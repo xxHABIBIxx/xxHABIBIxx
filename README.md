@@ -21,6 +21,6 @@
 
 ## Tech · Technologies
 
-Python · C# · FastAPI · scikit-learn · pandas · Unity · OpenXR · Flutter · Git / GitHub
+Python · C# · C++ · FastAPI · scikit-learn · pandas · Unity · OpenXR · Flutter · Git / GitHub
 
 📍 Moncton, NB, Canada
